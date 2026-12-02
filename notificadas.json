@@ -1,12 +1,17 @@
 {
- "fecha": "2026-12-01",
+ "fecha": "2026-12-02",
  "claves": [
-  "AE-42-2026|Cuaderno principal|Aprueba Acuerdo Extrajudicial N° 42/2026|01/12/2026 20:30",
-  "C-518-2024|Cuaderno principal|No ha lugar|01/12/2026 07:00",
-  "C-521-2024|Cuaderno principal|Como se pide|01/12/2026 07:00",
-  "C-527-2025|Cuaderno principal|Se cita a audiencia de percepción documental|01/12/2026 07:00",
-  "C-535-2025|Cuaderno principal|Se resuelve|01/12/2026 07:00",
-  "C-570-2026|Cuaderno principal|Da curso a medida prejudicial precautoria/ probatoria/ preparatoria|01/12/2026 07:00",
-  "C-571-2026|Cuaderno principal|Da curso a la demanda o requerimiento|01/12/2026 07:00"
+  "C-386-2019|Cuaderno principal|Téngase presente|02/12/2026 07:00",
+  "C-451-2022|Cuaderno principal|Téngase presente|02/12/2026 07:00",
+  "C-511-2024|Cuaderno principal|Ha lugar|02/12/2026 07:00",
+  "C-518-2024|Cuaderno principal|Se resuelve|02/12/2026 07:00",
+  "C-521-2024|Cuaderno de incorporación del expediente de investigación FNE|Por cumplido lo ordenado|02/12/2026 07:00",
+  "C-521-2024|Cuaderno de tramitación incidental de solicitudes de confidencialidad de terceros|Por cumplido lo ordenado|02/12/2026 07:00",
+  "C-556-2026|Cuaderno principal|De oficio|02/12/2026 07:00",
+  "C-563-2026|Cuaderno principal|Ha lugar|02/12/2026 07:00",
+  "C-564-2026|Cuaderno principal|Téngase presente|02/12/2026 07:00",
+  "C-568-2026|Cuaderno principal|Previo a resolver|02/12/2026 07:00",
+  "CIP-6-2020|Cuaderno principal|De oficio|02/12/2026 07:00",
+  "NC-527-2023|Cuaderno principal|Téngase presente|02/12/2026 07:00"
  ]
 }
