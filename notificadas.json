@@ -1,14 +1,17 @@
 {
- "fecha": "2026-12-15",
+ "fecha": "2026-12-16",
  "claves": [
-  "C-349-2018|Cuaderno de Cumplimiento Incidental|Se resuelve|15/12/2026 07:00",
-  "C-487-2023|Cuaderno principal|Estése a lo resuelto|15/12/2026 07:00",
-  "C-511-2024|Cuaderno principal|Por acompañado|15/12/2026 07:00",
-  "C-521-2024|Cuaderno de incorporación del expediente de investigación FNE|No ha lugar|15/12/2026 07:00",
-  "C-521-2024|Cuaderno principal|Traslado |15/12/2026 07:00",
-  "C-531-2025|Cuaderno de Cumplimiento Incidental|Traslado|15/12/2026 07:00",
-  "NC-559-2026|Cuaderno principal|Téngase por anunciada|15/12/2026 07:00",
-  "NC-578-2026|Cuaderno principal|Rechaza inicio de procedimiento de consulta |15/12/2026 07:00",
-  "NC-580-2026|Cuaderno principal|Previo a proveer|15/12/2026 07:00"
+  "AE-42-2026|Cuaderno principal|Como se pide|16/12/2026 07:00",
+  "C-451-2022|Cuaderno principal|Por acompañado|16/12/2026 07:00",
+  "C-487-2023|Cuaderno principal|De oficio|16/12/2026 07:00",
+  "C-511-2024|Cuaderno principal|Por acompañado|16/12/2026 07:00",
+  "C-521-2024|Cuaderno de incorporación del expediente de investigación FNE|De oficio|16/12/2026 07:00",
+  "C-521-2024|Cuaderno principal|De oficio, ténganse por acompañadas con citación|16/12/2026 07:00",
+  "C-527-2025|Cuaderno principal|De oficio, ténganse por acompañadas con citación|16/12/2026 07:00",
+  "C-568-2026|Cuaderno principal|Previo a resolver|16/12/2026 07:00",
+  "C-570-2026|Cuaderno principal|Previo a resolver|16/12/2026 07:00",
+  "C-571-2026|Cuaderno principal|Previo a resolver|16/12/2026 07:00",
+  "CIP-16-2024|Cuaderno principal|Como se pide|16/12/2026 07:00",
+  "NC-559-2026|Cuaderno principal|Téngase presente|16/12/2026 07:00"
  ]
 }
