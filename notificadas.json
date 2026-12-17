@@ -1,17 +1,9 @@
 {
- "fecha": "2026-12-16",
+ "fecha": "2026-12-17",
  "claves": [
-  "AE-42-2026|Cuaderno principal|Como se pide|16/12/2026 07:00",
-  "C-451-2022|Cuaderno principal|Por acompañado|16/12/2026 07:00",
-  "C-487-2023|Cuaderno principal|De oficio|16/12/2026 07:00",
-  "C-511-2024|Cuaderno principal|Por acompañado|16/12/2026 07:00",
-  "C-521-2024|Cuaderno de incorporación del expediente de investigación FNE|De oficio|16/12/2026 07:00",
-  "C-521-2024|Cuaderno principal|De oficio, ténganse por acompañadas con citación|16/12/2026 07:00",
-  "C-527-2025|Cuaderno principal|De oficio, ténganse por acompañadas con citación|16/12/2026 07:00",
-  "C-568-2026|Cuaderno principal|Previo a resolver|16/12/2026 07:00",
-  "C-570-2026|Cuaderno principal|Previo a resolver|16/12/2026 07:00",
-  "C-571-2026|Cuaderno principal|Previo a resolver|16/12/2026 07:00",
-  "CIP-16-2024|Cuaderno principal|Como se pide|16/12/2026 07:00",
-  "NC-559-2026|Cuaderno principal|Téngase presente|16/12/2026 07:00"
+  "C-386-2019|Cuaderno principal|Sentencia N° 220/2026|17/12/2026 07:00",
+  "C-527-2025|Cuaderno principal|Téngase por notificado|17/12/2026 07:00",
+  "CIP-5-2020|Cuaderno principal|Por interpuesta reclamación|17/12/2026 07:00",
+  "NC-559-2026|Cuaderno principal|No ha lugar|17/12/2026 07:00"
  ]
 }
